@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.30.0",
-    "tar": "8.0.2",
+    "tar": "8.1.4",
     "zod": "3.25.76"
   },
   "repository": {
